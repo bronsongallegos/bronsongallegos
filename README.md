@@ -12,7 +12,7 @@ My technical background includes Windows and Linux administration, identity and 
 | --- | --- |
 | Enterprise AI Platform Support | Complex application troubleshooting, escalation handling, and technical guidance |
 | Identity & Directory Services | [Active Directory Lab](https://github.com/bronsongallegos/Active-Directory-Project/blob/main/README.md) – domain controller, DNS, user provisioning, and domain join |
-| Security Monitoring & SIEM | Wazuh SIEM home lab – Windows event collection and alert validation |
+| SIEM Fundamentals | Previous Wazuh home lab (Windows event collection and alert validation) |
 | Network & Application Diagnostics | HAR file analysis, browser diagnostics, and network troubleshooting |
 | Windows & Linux Administration | Multi-VM labs and Ubuntu via WSL |
 | Virtualization & Lab Architecture | VMware Workstation and VirtualBox environments |
