@@ -11,6 +11,7 @@ My technical background includes Windows and Linux administration, identity and 
 | Skill | Primary Demonstration |
 | --- | --- |
 | Enterprise AI Platform Support | Complex application troubleshooting, escalation handling, and technical guidance |
+| AI Security Evaluation & Python | [AI-Assisted Security Alert Triage Benchmark](https://github.com/bronsongallegos/AI-Alert-Triage) - completed 10-case synthetic pilot comparing rule-based and AI triage; evaluated false positives, under-triage, and contextual judgment |
 | Identity & Directory Services | [Active Directory Lab](https://github.com/bronsongallegos/Active-Directory-Project/blob/main/README.md) – domain controller, DNS, user provisioning, and domain join |
 | SIEM Fundamentals | Previous Wazuh home lab (Windows event collection and alert validation) |
 | Network & Application Diagnostics | HAR file analysis, browser diagnostics, and network troubleshooting |
